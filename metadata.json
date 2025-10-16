@@ -1,0 +1,5 @@
+{
+  "name": "Professional Tone Adjuster",
+  "description": "A tool to rewrite text in a chosen tone (friendly, serious, casual, formal, etc.) using the Gemini API. Enhance your writing by easily adjusting its tone to fit any context.",
+  "requestFramePermissions": []
+}
